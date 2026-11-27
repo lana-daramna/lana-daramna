@@ -19,7 +19,6 @@ I enjoy working across software development, backend systems, artificial intelli
 - 🎓 Computer Engineering Student at Birzeit University.
 - 💻 Interested in Software Engineering and Backend Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- ⚙️ Interested in Distributed Systems and Cloud Technologies.
 - 🚀 Always learning, building, and experimenting with new ideas.
 
 ---
